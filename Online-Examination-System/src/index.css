@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-exam-blue-dark: #2c5282;
+  --color-exam-blue-primary: #3182ce;
+  --color-exam-blue-light: #ebf8ff;
+  
+  --color-admin-blue: #3b5998;
+  --color-teacher-orange: #f6ad55;
+  --color-student-teal: #38b2ac;
+  
+  --color-sidebar-bg: #f7fafc;
+  --color-sidebar-active: #3182ce;
+}
+
+body {
+  @apply font-sans antialiased bg-slate-50 text-slate-900;
+}
